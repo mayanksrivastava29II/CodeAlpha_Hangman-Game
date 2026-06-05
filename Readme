@@ -1,0 +1,40 @@
+# Hangman Game
+
+A simple Python command-line Hangman game created as part of the CodeAlpha Internship task.
+
+## Project Details
+- Author: Mayank Srivastava
+- Task: CodeAlpha Internship - Task 1
+- Language: Python
+
+## Features
+- Random word selection from a predefined list
+- Letter-by-letter guessing
+- 6 chances to guess the word
+- Replay option after each round
+- Simple console-based interface
+
+## How to Run
+1. Open the project folder in Python.
+2. Run the Python file:
+   python "hangman py"
+3. Enter letters to guess the hidden word.
+4. Type `yes` or `y` to play again, or `no` to exit.
+
+## Game Rules
+- You can guess one letter at a time.
+- Each wrong guess reduces your remaining chances.
+- You win by guessing all letters in the word before running out of chances.
+
+## Example Output
+Welcome to Hangman Game!!
+Guess the word letter by letter.
+You have 6 chances.
+
+## Note
+The word list currently includes:
+- Manikshaw
+- Bharat
+- Poonawala
+- Vikrant
+- Tejas
